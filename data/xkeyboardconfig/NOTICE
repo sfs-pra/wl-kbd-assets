@@ -1,0 +1,6 @@
+The bundled `layouts.cfg` file in this directory is derived from lxpanel
+(`plugins/xkb/xkeyboardconfig/layouts.cfg`) and is redistributed under
+GPL-2.0-or-later terms.
+
+Source reference:
+https://github.com/lxde/lxpanel
